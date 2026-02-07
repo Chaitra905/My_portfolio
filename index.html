@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitra Kallanagouda Patil | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #08080a;
+            --accent: #00d2ff;
+            --glass: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text: #ffffff;
+            --text-dim: #a0a0a0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.6; }
+
+        /* Background Glows */
+        .glow { position: fixed; width: 40vw; height: 40vw; background: radial-gradient(circle, rgba(0, 210, 255, 0.1) 0%, transparent 70%); z-index: -1; filter: blur(80px); }
+        .glow-1 { top: -10%; left: -10%; }
+        .glow-2 { bottom: -10%; right: -10%; }
+
+        nav { position: fixed; top: 0; width: 100%; padding: 20px 0; z-index: 1000; backdrop-filter: blur(10px); border-bottom: 1px solid var(--glass-border); }
+        .nav-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        .nav-links { display: flex; list-style: none; gap: 25px; }
+        .nav-links a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        section { max-width: 1100px; margin: 0 auto; padding: 100px 20px; }
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); background: linear-gradient(to right, #fff, var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .glass-card { background: var(--glass); border: 1px solid var(--glass-border); backdrop-filter: blur(15px); border-radius: 24px; padding: 35px; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .glass-card:hover { transform: translateY(-10px) scale(1.02); border-color: var(--accent); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        .pill { display: inline-block; padding: 5px 15px; background: rgba(0, 210, 255, 0.1); border: 1px solid var(--accent); border-radius: 50px; font-size: 0.8rem; margin: 5px; color: var(--accent); }
+        
+        .contact-item { margin: 15px 0; display: flex; align-items: center; gap: 10px; color: var(--text-dim); }
+        .contact-item a { color: var(--accent); text-decoration: none; }
+
+        .reveal { opacity: 0; transform: translateY(40px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        footer { text-align: center; padding: 50px; border-top: 1px solid var(--glass-border); color: var(--text-dim); font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" style="text-decoration:none; color:var(--accent); font-weight:700; font-size:1.5rem;">CP.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1 class="reveal">Chaitra Kallanagouda Patil</h1> <p class="reveal" style="font-size:1.4rem; color:var(--text-dim); margin:15px 0;">Master's of Computer Application (MCA)</p> <div class="reveal" style="margin-top:20px;">
+            <a href="#contact" style="padding:12px 30px; background:var(--accent); color:#000; text-decoration:none; border-radius:12px; font-weight:600;">Hire Me</a>
+        </div>
+    </header>
+
+    <section id="about" class="reveal">
+        <h2 style="font-size:2.5rem; margin-bottom:30px;">Education</h2>
+        <div class="glass-card">
+            <h3>Chetan Business School, Hubli</h3> <p style="color:var(--accent); font-weight:600;">Master's of Computer Application (MCA)</p> <p style="margin-top:15px; color:var(--text-dim);">Focusing on advanced computing, software engineering, and modern web architectures during the 2024-2026 academic period.</p> </div>
+    </section>
+
+    <section id="skills" class="reveal">
+        <h2 style="font-size:2.5rem; margin-bottom:30px;">Technical Toolkit</h2>
+        <div class="grid">
+            <div class="glass-card">
+                <h4 style="margin-bottom:15px;">Programming & Backend</h4>
+                <div class="pill">Java</div> <div class="pill">JavaScript</div> <div class="pill">Object-Oriented Programming</div> <div class="pill">Node.js</div> <div class="pill">Flask</div> <div class="pill">Python</div> </div>
+            <div class="glass-card">
+                <h4 style="margin-bottom:15px;">Frontend & Design</h4>
+                <div class="pill">HTML</div> <div class="pill">CSS</div> <div class="pill">Bootstrap</div> <div class="pill">React.js</div> <div class="pill">UI/UX Design</div> </div>
+            <div class="glass-card">
+                <h4 style="margin-bottom:15px;">Databases & Tools</h4>
+                <div class="pill">MySQL</div> <div class="pill">MongoDB</div> <div class="pill">GitHub</div> <div class="pill">VS Code</div> </div>
+        </div>
+    </section>
+
+    <section id="projects" class="reveal">
+        <h2 style="font-size:2.5rem; margin-bottom:30px;">Technical Projects</h2>
+        <div class="grid">
+            <div class="glass-card">
+                <h3>Student Performance Analysis</h3> <p style="font-size:0.9rem; color:var(--text-dim); margin:15px 0;">Designed a web-based analytics platform to track and visualize academic and behavioral performance using dynamic dashboards and real-time data visualization.</p> <p style="color:var(--accent); font-size:0.8rem;">HTML • CSS • JavaScript • MongoDB</p> </div>
+            <div class="glass-card">
+                <h3>Crop Recommendation System</h3> <p style="font-size:0.9rem; color:var(--text-dim); margin:15px 0;">Developed an ML-based system analyzing soil texture and color via OpenCV to identify high-yield crops, achieving 85%+ accuracy.</p> <p style="color:var(--accent); font-size:0.8rem;">Python • ML • OpenCV</p> </div>
+        </div>
+    </section>
+
+    <section class="reveal">
+        <h2 style="font-size:2.5rem; margin-bottom:30px;">Certifications</h2>
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="glass-card" style="padding:20px;">⭐ AI/ML Certification</div> <div class="glass-card" style="padding:20px;">⭐ Full Stack Web Development</div> <div class="glass-card" style="padding:20px;">⭐ Unnati Soft Skill Development</div> <div class="glass-card" style="padding:20px;">⭐ UI/UX Design Basics</div> </div>
+    </section>
+
+    <section id="contact" class="reveal">
+        <h2 style="font-size:2.5rem; margin-bottom:30px;">Get In Touch</h2>
+        <div class="glass-card">
+            <div class="contact-item">📧 Email: <a href="mailto:chaitrapatil.mca@gmail.com">chaitrapatil.mca@gmail.com</a></div> <div class="contact-item">📞 Phone: <span>(+91) 9110276178</span></div> <div class="contact-item">🔗 LinkedIn: <a href="https://linkedin.com/in/chaitra-kallanagoudapatil23ba52343" target="_blank">View Profile</a></div> <div class="contact-item">💻 GitHub: <a href="https://github.com/Chaitra905" target="_blank">Chaitra905</a></div> </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chaitra Kallanagouda Patil. Professional MCA Portfolio.</p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
